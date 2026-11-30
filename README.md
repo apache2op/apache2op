@@ -6,7 +6,7 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/black-prism-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="assets/black-prism-light.svg">
-  <img src="assets/black-prism-dark.svg" align="right" width="210" style="margin-top: -25px; margin-left: 20px; margin-bottom: 60px;" />
+  <img src="assets/black-prism-dark.svg" align="right" width="200" style="margin-top: -20px; margin-left: 20px; margin-bottom: 50px;" />
 </picture>
 
 - currently working as an AEM developer at **[Bluethink](https://www.bluethinkinc.com/)**
