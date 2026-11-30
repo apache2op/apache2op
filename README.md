@@ -42,3 +42,8 @@
   ![](http://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=apache2op&theme=transparent)
 
 </details> -->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="scramble-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="scramble-light.svg">
+  <img alt="Scramble Effect" src="scramble-dark.svg">
+</picture>
