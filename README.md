@@ -3,7 +3,11 @@
   <img align="right" height="24" src="https://komarev.com/ghpvc/?username=apache2op&label=Profile%20views&color=0e75b6&style=flat" alt="apache2op" />
 </h3>
 
-<img src="assets/black-prism.svg" align="right" width="200" style="margin-top: 5px; margin-left: 20px; margin-bottom: 50px;" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/black-prism-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/black-prism-light.svg">
+  <img src="assets/black-prism-dark.svg" align="right" width="250" style="margin-top: -20px; margin-left: 20px; margin-bottom: 50px;" />
+</picture>
 
 - currently working as an AEM developer at **[Bluethink](https://www.bluethinkinc.com/)**
 - currently learning **Rust**
