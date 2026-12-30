@@ -32,11 +32,12 @@
 <img align="absmiddle" height="24" src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square" alt="MySQL" />
 
 **tools in my inventory:**
+<img align="absmiddle" height="24" src="https://img.shields.io/badge/OpenCode-000?style=flat-square" alt="OpenCode" />
 <img align="absmiddle" height="24" src="https://img.shields.io/badge/VS%20Code-007ACC?style=flat-square" alt="VS Code" />
 <img align="absmiddle" height="24" src="https://img.shields.io/badge/Eclipse-2C2255?style=flat-square" alt="Eclipse" />
 <img align="absmiddle" height="24" src="https://img.shields.io/badge/Ubuntu-E95420?style=flat-square" alt="Ubuntu" />
 <img align="absmiddle" height="24" src="https://img.shields.io/badge/Windows-0078D6?style=flat-square" alt="Windows" />
-<img align="absmiddle" height="24" src="https://img.shields.io/badge/OpenCode-000?style=flat-square" alt="OpenCode" />
+
 
 <!-- <h3 align="left">Currently Listening:</h3>
 
